@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+openpyxl
+joblib
+fastapi
+uvicorn
+pydantic
+evidently==0.3.2
+numpy==1.26.4
